@@ -1,0 +1,26 @@
+{
+  "name": "webpacck",
+  "version": "1.0.0",
+  "description": "Настройки Webpack, шаблон для начала работы.",
+  "main": "index.js",
+  "scripts": {
+    "build": "webpack --mode=production",
+    "watch": "webpack --watch --mode=development",
+    "start": "webpack serve --mode=development --open"
+  },
+  "author": "Kazak",
+  "license": "ISC",
+  "devDependencies": {
+    "webpack": "^5.101.3",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KaZaKDon/webpack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KaZaKDon/webpack/issues"
+  },
+  "homepage": "https://github.com/KaZaKDon/webpack#readme"
+}
